@@ -1,0 +1,12 @@
+name = "erdos708"
+version = "0.1.0"
+defaultTargets = ["Erdos708"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "de5ce8a9a66a4aa68a9bdbb35b63a06d34d9ca11"
+
+# Root module Erdos708.lean imports the verified closure only (see that file).
+[[lean_lib]]
+name = "Erdos708"
